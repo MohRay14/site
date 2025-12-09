@@ -1,0 +1,94 @@
+h1 { 
+    display: flex;
+    justify-content: center;
+    font-size: 75px;
+    background-color: rgba(255, 255, 145, 0.4);
+    margin: 0px;
+    margin-bottom: 80px;
+    width: 100%;
+} 
+
+body { 
+    margin: 0px;
+    padding: 0;
+    max-width: 66.5%;
+    width: auto;
+    min-height: 100vh;
+}
+
+section {
+    height: 100%;
+    width: 100%;
+}
+
+@media (max-width=768px) {
+    .er {
+        flex-direction: column;
+        padding: 1rem;
+    }
+}
+.er {
+    min-height: 100%;
+    min-width: 720px;
+    max-width: 150%;
+    height: auto;
+    width: 150%;
+    z-index: -1;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    background-image: url("../img/eldenring/er_fs.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: #464646;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+}
+
+#grand_cadre {
+    border: 0px solid ;
+    padding: 30px;
+    background-color: rgba(30, 30, 30, 0.6);
+    max-width: 82%;
+}
+
+#petit_cadre {
+    border: 1px solid #bbdafe;
+    box-shadow: 1px 1px 15px 2px #d6e8fe;
+    background: rgba(20, 20, 20, 0.6); 
+}
+
+#titre {
+    color: #A18D6D;
+    font-size: 50px;
+    padding-top: 20px;
+}
+#para1 {
+    display: flex;
+}
+
+p {
+    color: #A18D6D;
+    font-size: 30px;
+    padding: 20px;
+    text-size-adjust: auto;
+}
+
+#placi{
+    width: 35%;
+    display: flex;
+    justify-self: end;
+    
+}
+#para2_2 {
+    display: flex;
+}
+
+#img_mel {
+    display: flex;
+    justify-self: start;
+    height: 450px;
+    width: auto;
+}

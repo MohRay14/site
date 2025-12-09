@@ -1,0 +1,151 @@
+/*============Naruto==========*/
+
+body {
+    background-color: #1C1C1F;
+    margin: 0px;
+    font-size: 30px;
+}
+
+#titre {
+    /* background: #F5432D; */
+    color: orange;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    margin: 0px;
+    font-family: "Danfo", serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-variation-settings:
+    "ELSH" 0;
+    padding-left: 64px;
+}
+#titre a{
+    text-decoration: none;
+    color: inherit;
+}
+#titre a:hover{
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+
+#nav {
+    margin: 50px;
+    align-items: center;
+}
+
+.center-text-accueil{
+    color: darkorange;
+
+}
+.section_naruto_1{
+    background: url("../img/manga/sasuke_naruto.png") no-repeat;
+    height: 900px;
+    width: auto;
+    background-position: center;
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+
+#naruto_couverture{
+    height: 300px;
+    width: 200px;
+    margin-top: 20px;
+    border-radius: 20px;
+    filter: drop-shadow(5px 8px 15px black);
+
+    
+}
+
+.texte_naruto_1{
+    padding-left: 40px;
+    padding-bottom: 40px;
+    padding-right: 40px;
+    padding-top: 40px;
+    border-radius: 20px;
+    background-color: darkorange;
+    filter: drop-shadow(5px 8px 15px black);
+    font-size: 25px;
+}
+
+
+
+.section_naruto_2{
+    display: flex;
+    flex-direction: column;
+}
+
+
+.div_naruto{
+    display: flex  ;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 50px;
+}
+
+.naruto_img{
+    height: 300px;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: right;
+
+}
+
+#kyubi_img{
+    height: 300px;
+    width: 600px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.texte_naruto_2{
+    color: orange;
+    padding: 110px;
+}
+
+
+.pied_page {
+  text-align: center;
+  padding: 5px;
+  color:orange;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.pop_naruto{
+    max-width: 100px;
+    filter: drop-shadow(5px 8px 15px black);
+    display: flex;
+    flex-direction: row;
+    justify-content: left;
+    align-items: left;
+
+}
+
+.pop_sasuke{
+max-width: 115px;
+filter: drop-shadow(5px 8px 15px black);
+display: flex;
+flex-direction: row;
+justify-content: left;
+align-items: left;
+
+}
+
